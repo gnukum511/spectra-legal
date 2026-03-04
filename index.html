@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectra — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #06070b;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      color: #00e8a4;
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      color: #00e8a4;
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid #1a1d27;
+      padding-bottom: 0.3rem;
+    }
+    h3 {
+      color: #b0b0b0;
+      font-size: 1.05rem;
+      margin-top: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+    p { margin: 0.6rem 0; }
+    strong { color: #ffffff; }
+    ul {
+      margin: 0.5rem 0 0.5rem 1.5rem;
+    }
+    li { margin: 0.3rem 0; }
+    a { color: #00e8a4; }
+    .meta {
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1d27;
+      margin: 2rem 0;
+    }
+    .footer {
+      color: #666;
+      font-style: italic;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Spectra — Privacy Policy</h1>
+    <p class="meta"><strong>Effective Date:</strong> February 21, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> February 21, 2026</p>
+
+    <h2>Overview</h2>
+    <p>Spectra is a personal safety and ambient awareness application that detects nearby Bluetooth Low Energy (BLE) devices. Your privacy is fundamental to how Spectra is designed and built.</p>
+    <p><strong>The core principle: all your data stays on your device.</strong></p>
+
+    <h2>Data Collection</h2>
+
+    <h3>What Spectra Collects</h3>
+    <p>Spectra collects the following data <strong>locally on your device only</strong>:</p>
+    <ul>
+      <li><strong>BLE advertising data</strong> — manufacturer identifiers, signal strength (RSSI), service UUIDs, and advertising payload metadata from nearby Bluetooth devices</li>
+      <li><strong>Device fingerprints</strong> — composite hashes generated from BLE advertising data, used to re-identify the same device across sessions without storing personally identifiable information</li>
+      <li><strong>Location data</strong> (with your permission) — latitude, longitude, and accuracy used to tag scan sessions with spatial context for follower detection</li>
+      <li><strong>Crowd density estimates</strong> — anonymous device counts and estimated people nearby</li>
+    </ul>
+
+    <h3>What Spectra Does NOT Collect</h3>
+    <ul>
+      <li>No personal information (name, email, phone number)</li>
+      <li>No account or login credentials</li>
+      <li>No advertising identifiers</li>
+      <li>No data from other apps on your device</li>
+      <li>No MAC addresses of identified individuals</li>
+    </ul>
+
+    <h2>Data Storage</h2>
+    <p>All data is stored <strong>exclusively on your device</strong> using an encrypted SQLite database (SQLCipher). No data is transmitted to any server, cloud service, or third party.</p>
+    <ul>
+      <li>Device sighting records are automatically deleted after <strong>30 days</strong></li>
+      <li>Density history is automatically deleted after <strong>90 days</strong></li>
+      <li>You can export or delete all data at any time from the Settings screen</li>
+    </ul>
+
+    <h2>Permissions</h2>
+
+    <h3>Bluetooth (Required)</h3>
+    <p>Spectra requires Bluetooth access to scan for nearby BLE devices. This is the core functionality of the app. Scanning is used solely for ambient awareness and personal safety detection.</p>
+
+    <h3>Location (Optional, Recommended)</h3>
+    <p>Location access enables spatial context detection, which significantly improves follower detection accuracy. When granted:</p>
+    <ul>
+      <li><strong>While Using</strong>: Location is used only when the app is open</li>
+      <li><strong>Always Allow</strong>: Location is also used in the background for continuous protection</li>
+    </ul>
+    <p>Location data is stored only on your device and is never shared.</p>
+
+    <h3>Background Processing (Optional)</h3>
+    <p>Background modes enable continuous scanning when the app is not in the foreground, providing ongoing protection.</p>
+
+    <h2>Data Sharing</h2>
+    <p><strong>Spectra does not share any data with third parties.</strong> There are no analytics services, advertising networks, or cloud backends. The app operates entirely offline after installation.</p>
+
+    <h2>Data Export and Deletion</h2>
+    <p>You have full control over your data:</p>
+    <ul>
+      <li><strong>Export</strong>: Export all stored data as a JSON file from the Settings screen</li>
+      <li><strong>Delete</strong>: Permanently delete all stored data from the Settings screen</li>
+      <li><strong>Uninstall</strong>: Removing the app deletes all associated data from your device</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>Spectra does not knowingly collect data from children under 13. The app does not require any personal information to operate.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. Any changes will be reflected in the "Last Updated" date above and included in app updates.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy or Spectra's data practices, contact:</p>
+    <p><strong>Email:</strong> <a href="mailto:privacy@spectra-app.com">privacy@spectra-app.com</a></p>
+
+    <hr>
+    <p class="footer">Spectra is designed with privacy by default. No cloud. No servers. No tracking. Your awareness, your data, your device.</p>
+  </div>
+</body>
+</html>
